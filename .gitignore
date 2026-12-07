@@ -1,0 +1,37 @@
+# ---- 运行时产物（服务进程自动重建）----
+*.log
+nohup.out
+memory.txt
+data/**/log/*
+!data/**/log/.gitkeep
+data/**/data/runtime/*
+!data/**/data/runtime/.gitkeep
+
+# ---- 大体积美术资源（3.1GB，另行打包分发，解压到 GameApp2/ 下）----
+www/wwwroot/GameApp2/map/
+www/wwwroot/GameApp2/res/
+
+# ---- 本机工具与文档（非仓库内容）----
+.commandcode/
+ebook/
+.backup-before-fix-*.tar.gz
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
+www/wwwroot/GameApp2/*.tar
+
+# Local deployment/download artifacts, never publish user saves or credentials.
+/downloads/
+/local-logs/
+/local/
+*.qcow2
+*.vhdx
+*.part
+*.partial
+*.pem
+id_ed25519*
+known_hosts
+__pycache__/
+*.pyc
+www/wwwroot/GameApp2/resource_Publish/cfg/*.local

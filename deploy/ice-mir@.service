@@ -1,0 +1,16 @@
+[Unit]
+Description=ice-mir game component %i
+Requires=mariadb.service
+After=network-online.target mariadb.service
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /opt/ice-mir/tools/run-component.sh %i
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/opt/ice-mir/local-logs/%i.log
+StandardError=append:/opt/ice-mir/local-logs/%i.log
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

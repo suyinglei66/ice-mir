@@ -1,0 +1,44 @@
+[
+  {
+    "file": "bx-assets-20261201.tar.p000",
+    "bytes": 503316480,
+    "sha256": "d4865cc3beeaa8fbbc469b21db573f3ab378dda21995b71f04bc91974d105611",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p000",
+    "verified": true
+  },
+  {
+    "file": "bx-assets-20261201.tar.p001",
+    "bytes": 503316480,
+    "sha256": "9d552434fd0b96be5763b0f42eca0022c74e9bb9308b2bb5df1e6570eb41466c",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p001",
+    "verified": true
+  },
+  {
+    "file": "bx-assets-20261201.tar.p002",
+    "bytes": 503316480,
+    "sha256": "98dda25a835898ed249a9382cf4eb943360d53bf29082098c4ab75229e208e19",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p002",
+    "verified": true
+  },
+  {
+    "file": "bx-assets-20261201.tar.p003",
+    "bytes": 482344960,
+    "sha256": "0059eb74bdf19efcf64d5c2bca3575266d943ccb82199277972727e2bc1e0cb5",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p003",
+    "verified": true
+  },
+  {
+    "file": "bx-assets-20261201.tar.p01a",
+    "bytes": 503316480,
+    "sha256": "1cc57358fdf98dcc1bb1813afcae38f1fbcaaa193d82faa954b0e3e017d934b3",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p01a",
+    "verified": true
+  },
+  {
+    "file": "bx-assets-20261201.tar.p01b",
+    "bytes": 399308800,
+    "sha256": "28dcae03b155b15b47162e706ba58650ecf9f804051703489d7226be4df38c7d",
+    "source": "https://github.com/suyinglei66/ice-mir/releases/download/v1.0-assets/bx-assets-20261201.tar.p01b",
+    "verified": true
+  }
+]
